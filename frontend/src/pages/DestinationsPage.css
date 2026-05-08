@@ -1,0 +1,30 @@
+.destinations-page { padding: 6rem 0 4rem; }
+.destinations-header { margin-bottom: 2.5rem; }
+.destinations-header .section-subtitle { margin-top: 0.75rem; }
+
+.dest-filters { padding: 1.5rem; margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.search-bar { position: relative; }
+.search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-size: 1rem; }
+.search-input { padding-left: 2.5rem !important; }
+.filter-row, .tag-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.filter-label { font-size: 0.75rem; font-weight: 600; color: var(--clr-text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+
+.filter-chip {
+  padding: 0.35rem 0.9rem; border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.04); border: 1px solid var(--clr-border);
+  color: var(--clr-text-muted); font-size: 0.85rem; font-weight: 500;
+  cursor: pointer; transition: all var(--transition-base);
+}
+.filter-chip:hover { border-color: var(--clr-primary); color: var(--clr-primary-light); background: rgba(124,110,247,0.08); }
+.filter-chip.active { background: rgba(124,110,247,0.2); border-color: var(--clr-primary); color: var(--clr-primary-light); }
+.tag-chip { font-family: var(--font-body); }
+
+.results-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.results-count { font-size: 0.9rem; color: var(--clr-text-muted); }
+
+.empty-state { padding: 4rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.empty-icon { font-size: 3rem; }
+.empty-state h3 { font-size: 1.3rem; }
+.empty-state p { color: var(--clr-text-muted); }
+
+.continent-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }

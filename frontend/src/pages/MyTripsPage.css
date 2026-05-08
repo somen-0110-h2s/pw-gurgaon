@@ -1,0 +1,127 @@
+.my-trips-page {
+  padding-bottom: 4rem;
+}
+
+.trips-header {
+  margin-bottom: 3rem;
+}
+
+.empty-trips {
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.empty-icon {
+  font-size: 4rem;
+}
+
+.empty-trips h2 {
+  font-size: 1.75rem;
+}
+
+.empty-trips p {
+  color: var(--clr-text-muted);
+  max-width: 450px;
+  margin-bottom: 1rem;
+}
+
+.trips-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.trip-card {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.trip-card:hover {
+  border-color: var(--clr-primary);
+  transform: translateX(5px);
+  background: rgba(124, 110, 247, 0.05);
+}
+
+.trip-card-content {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.trip-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.trip-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--clr-text-muted);
+}
+
+.trip-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.trip-cost {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--clr-primary-light);
+}
+
+.trip-card-actions {
+  margin-left: 2rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--clr-border);
+}
+
+.btn-delete {
+  font-size: 1.25rem;
+  opacity: 0.3;
+  transition: all var(--transition-base);
+}
+
+.trip-card:hover .btn-delete {
+  opacity: 0.7;
+}
+
+.btn-delete:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .trip-card-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .trip-status {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .trip-meta {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
